@@ -10,4 +10,5 @@
         <maven.compiler.release>17</maven.compiler.release>
         <exec.mainClass>com.mycompany.cartaspoker.CartasPoker</exec.mainClass>
     </properties>
+    <name>ED-Poker-Efra</name>
 </project>
